@@ -3,22 +3,22 @@
 Phrase choc : ...
 
 - Type de projet : film ou série (prise de vue réelle ou animation)
-- Auteur : ...
+- Auteur : Lukas Ton Rojas 
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : ...
+Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : jeune adulte et plus qui aime le cinéma et les liminals spaces.
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : 
 
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Backrooms | ... | ... | ... |
+| Vholume | ... | ... | ... |
 
 ## 2. Le concept
 
