@@ -1,6 +1,6 @@
-# Titre du film ou de la série
+# Off Track
 
-Phrase choc : ...
+Phrase choc : En  dehors du chemin, les murs ont des souvenirs
 
 - Type de projet : film ou série (prise de vue réelle ou animation)
 - Auteur : Lukas Ton Rojas 
@@ -9,37 +9,37 @@ Phrase choc : ...
 
 ### Le public cible
 
-Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : jeune adulte et plus qui aime le cinéma et les liminals spaces.
+Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : jeune adulte et plus qui aime le cinéma et les liminal spaces.
 
-Ce qui est important pour ce public : 
+Ce qui est important pour ce public : D'aller voir un film avec un scénario intéressant avec des décors "liminal spaces". 
 
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Backrooms | ... | ... | ... |
-| Vholume | ... | ... | ... |
+| Backrooms | L'univers Backrooms est pour moi la force | Pour moi le scénario n'était pas au niveau de l'univers | Mon univers sera plus basé sur l'esthétique brutaliste  |
+| Vholume | Le côté et l'esthétique brutaliste | C'est un jeu court et il n'y a pas de construction d'univers | Je vais pouvoir développer davantage mon univers vu que c'est plus un jeu court mais un long-métrage  |
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : ...
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : ...
-- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ...
+- Une phrase (logline : un personnage, un objectif, un obstacle) : 
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Long métrage
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir
 
 ### Les éléments importants appliqués au projet
 
 <!-- Les 5 éléments importants en audiovisuel : concept et audience, intrigue, personnages, univers, direction cinématographique -->
 
-- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : ...
+- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : Le ton sérieux 
 - **L'intrigue** :
     - La situation de départ : ...
     - Le déclenchement : ...
     - Le revirement (plot twist) : ...
     - La fin : ...
 - **Le personnage principal** :
-    - Description (physique et psychologique) : ...
-    - Son désir (ce qu'il veut) : ...
-    - Son besoin (ce qu'il lui faut) : ...
+    - Description (physique et psychologique) : Un homme ayant la trentaine, célibataire. C'est un homme blanc 
+    - Son désir (ce qu'il veut) : Il veut réaliser un film (META : le film qu'il veut réaliser est en faite le film que l'on regarde)
+    - Son besoin (ce qu'il lui faut) : Il veut surmonte
     - Son évolution : ...
 - **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
 - **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
