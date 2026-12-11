@@ -1,6 +1,6 @@
 # Off Track
 
-Phrase choc : En  dehors du chemin, les murs ont des souvenirs
+Phrase choc : En  dehors du chemin, chaques murs ont des souvenirs.
 
 - Type de projet : film ou série (prise de vue réelle ou animation)
 - Auteur : Lukas Ton Rojas 
@@ -30,9 +30,9 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 <!-- Les 5 éléments importants en audiovisuel : concept et audience, intrigue, personnages, univers, direction cinématographique -->
 
-- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : Le ton sérieux 
+- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : Le ton sérieux pour faire passer mon message, la durée long pour développer mon personnage principal et son état psychologique et mon univers
 - **L'intrigue** :
-    - La situation de départ : ...
+    - La situation de départ : Nous suivons un homme de 30 ans qui n'est pas satisfait de sa vie et à fini avec une vie que ne lui plait pas (employée de bureau)
     - Le déclenchement : ...
     - Le revirement (plot twist) : ...
     - La fin : ...
