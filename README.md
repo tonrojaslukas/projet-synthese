@@ -32,17 +32,17 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 - **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : Le ton sérieux pour faire passer mon message, la durée long pour développer mon personnage principal et son état psychologique et mon univers
 - **L'intrigue** :
-    - La situation de départ : Nous suivons un homme de 30 ans (réalisateur qui a raté sa carrière, nous l'aprenderons plus tard) qui n'est pas satisfait de sa vie et à fini avec une vie que ne lui plait pas.  (employée de bureau)
+    - La situation de départ : Nous suivons un homme de 40 ans (réalisateur qui a raté sa carrière, nous l'aprenderons plus tard) qui n'est pas satisfait de sa vie et à fini avec une vie que ne lui plait pas.  (employée de bureau)
     - Le déclenchement : Comme chaque matin il se rend à son travail en métro, ce matin là il s'endort et se réveille dans une station de métro bétonnée. 
-    - Le revirement (plot twist) : Nous apprenons que l'univers dans lequel le protagoniste découvre est le fruit de son imagination et que le film qu'il voulait réaliser est autour de cette univers. 
-    - La fin : Au final tout ce qui se passait était dans sa tête et c'est 
+    - Le revirement (plot twist) : Nous apprenons que l'univers dans lequel le protagoniste découvre est le fruit de son imagination et que le film qu'il voulait réaliser est autour de cette univers. + Finalement sort de son imagination qui est l'expérience de l'univers métro brutaliste.
+    - La fin : Au final tout ce qui se passait était dans sa tête (imagination) et on dévoile le film que l'on viens de regarder est le film du protagoniste
 - **Le personnage principal** :
-    - Description (physique et psychologique) : Un homme ayant la trentaine, célibataire. C'est un homme blanc 
+    - Description (physique et psychologique) : Un homme ayant la quarantaine, célibataire. C'est un homme artistique, réalisateur, qui a beaucoup de regret, c'est un échec.
     - Son désir (ce qu'il veut) : Il veut réaliser un film (META : le film qu'il veut réaliser est en faite le film que l'on regarde)
-    - Son besoin (ce qu'il lui faut) : Il veut surmonte
-    - Son évolution : ...
-- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
-- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+    - Son besoin (ce qu'il lui faut) : Il veut surmonter son quotidien banal et veut pouvoir exercer son talent en tant que réalisateur
+    - Son évolution : Au départ au apprend son échec en tant que réalisateur, deviens employé de bureau, évolution à travers son univers (vis son film) à la fin renouveau et réaliser son film. 
+- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : Monde actuel à Hollywood 
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : Un éclairage sombre en général, rythme de montage plutôt lent.
 
 ### En quoi le concept répond aux attentes du public
 
@@ -54,9 +54,9 @@ Insérez l'image ici
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Futura
+    - Quel est le lien avec le projet? Une typographie simple et épurée pour épousé l'esthétique brutaliste architecturale 
+- Ambiance sonore et musique : Une ambiance légère et mélancolique (début du film), dans le monde brutaliste (musique lourde et brute)
 
 ## 4. Le scénarimage
 
