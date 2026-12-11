@@ -23,7 +23,7 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 ## 2. Le concept
 
 - Une phrase (logline : un personnage, un objectif, un obstacle) : 
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Long métrage
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Long métrage (2h)
 - Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir
 
 ### Les éléments importants appliqués au projet
@@ -32,10 +32,10 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 - **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : Le ton sérieux pour faire passer mon message, la durée long pour développer mon personnage principal et son état psychologique et mon univers
 - **L'intrigue** :
-    - La situation de départ : Nous suivons un homme de 30 ans qui n'est pas satisfait de sa vie et à fini avec une vie que ne lui plait pas (employée de bureau)
-    - Le déclenchement : ...
-    - Le revirement (plot twist) : ...
-    - La fin : ...
+    - La situation de départ : Nous suivons un homme de 30 ans (réalisateur qui a raté sa carrière, nous l'aprenderons plus tard) qui n'est pas satisfait de sa vie et à fini avec une vie que ne lui plait pas.  (employée de bureau)
+    - Le déclenchement : Comme chaque matin il se rend à son travail en métro, ce matin là il s'endort et se réveille dans une station de métro bétonnée. 
+    - Le revirement (plot twist) : Nous apprenons que l'univers dans lequel le protagoniste découvre est le fruit de son imagination et que le film qu'il voulait réaliser est autour de cette univers. 
+    - La fin : Au final tout ce qui se passait était dans sa tête et c'est 
 - **Le personnage principal** :
     - Description (physique et psychologique) : Un homme ayant la trentaine, célibataire. C'est un homme blanc 
     - Son désir (ce qu'il veut) : Il veut réaliser un film (META : le film qu'il veut réaliser est en faite le film que l'on regarde)
