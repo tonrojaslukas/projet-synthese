@@ -51,7 +51,7 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
-
+![moodboard]()
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
 - Typographies (au moins 2 graisses, pour le titre et le générique) : Futura
