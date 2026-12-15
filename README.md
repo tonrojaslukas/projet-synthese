@@ -61,12 +61,12 @@ Insérez l'image ici
 ## 4. Le scénarimage
 
 <!-- Les scènes clés -->
-
 Insérez l'image ici
+![scenarimage_entier](scenarimage_entier.jpeg)
 
-- Scène 1 : ... (cadrage, éclairage, son)
-- Scène 2 : ...
-- Scène 3 : ...
+- Scène 1 : ![scenarimage_01](scenarimage_01.jpeg)(cadrage, éclairage, son)
+- Scène 2 : ![scenarimage_02](scenarimage_02.jpeg)
+- Scène 3 : ![scenarimage_03](scenarimage_03.jpeg)
 
 ## 5. Le plan de développement
 
