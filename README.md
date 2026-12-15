@@ -24,7 +24,7 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 - Une phrase (logline : un personnage, un objectif, un obstacle) : 
 - Format (long métrage, série de ... épisodes de ... minutes, capsules) : Long métrage (2h)
-- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir, mélancolique et introspectif
 
 ### Les éléments importants appliqués au projet
 
@@ -114,13 +114,12 @@ Insérez l'image ici
 | 1 | ... |
 | 2 | ... |
 | 3 | ... |
-
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
+- Ce qui rend le projet innovant : Off Track fusionne l'esthétique des liminal spaces et du brutalisme avec une narration méta-cinématographique sur rêve artistique.
+- Ce qui le distingue de la concurrence : Le film utilise l'architecture brutaliste ppur la plupart des décors 
 - Pourquoi il pourrait attirer des contributeurs : ...
 
 ## 8. Sources et crédits
