@@ -96,11 +96,11 @@ Insérez l'image ici
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Lancer et optimiser les publicités ciblées
+- Tâche : Organisation d'une première projection et diffusion en salles
+- Tâche : Gérer la mise en circulation
+- Intervenants : Producteur, distributeur, attaché de presse
+- Livrable (ou mesure de succès) : nombre d'entrées/visionnages et retours critiques de la presse 
 
 ### Les risques
 
