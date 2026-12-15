@@ -2,7 +2,7 @@
 
 Phrase choc : En  dehors du chemin, chaques murs ont des souvenirs.
 
-- Type de projet : film ou série (prise de vue réelle ou animation)
+- Type de projet : film, prise de vue réelle
 - Auteur : Lukas Ton Rojas 
 
 ## 1. L'analyse des besoins
