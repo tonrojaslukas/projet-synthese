@@ -72,7 +72,7 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : : Écriture du scénario final
+- Tâche : Écriture du scénario final
 - Tâche : Repérages des lieux, conceptions des décors
 - Tâche : Casting du rôle principal
 - Intervenants : Scénariste-réalisateur, producteur, directeur de la photographie, chef décorateur, directeur de casting
