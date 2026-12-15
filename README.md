@@ -65,8 +65,8 @@ Insérez l'image ici
 ![scenarimage_entier](scenarimage_entier.jpeg)
 
 - Scène 1 : ![scenarimage_01](scenarimage_01.jpeg)(cadrage, éclairage, son)
-- Scène 2 : ![scenarimage_02](scenarimage_02.jpeg)
-- Scène 3 : ![scenarimage_03](scenarimage_03.jpeg)
+- Scène 2 : ![scenarimage_02](scenarimage_02.jpeg)(cadrage, éclairage, son)
+- Scène 3 : ![scenarimage_03](scenarimage_03.jpeg)(cadrage, éclairage, son)
 
 ## 5. Le plan de développement
 
