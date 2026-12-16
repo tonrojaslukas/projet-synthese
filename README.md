@@ -62,7 +62,7 @@ Insérez l'image ici
 
 <!-- Les scènes clés -->
 Insérez l'image ici
-![scenarimage_entier](scenarimage_entier.jpeg)
+![scenarimage_entier](scenarimage_entier2.jpeg)
 
 - Scène 1 : ![scenarimage_01](scenarimage_01.jpeg)(cadrage, éclairage, son)
 - Scène 2 : ![scenarimage_02](scenarimage_02.jpeg)(cadrage, éclairage, son)
