@@ -52,7 +52,7 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 Insérez l'image ici
 ![moodboard](moodboard_film.webp)
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Béton limina ET industriel 
     - Quel est le lien avec le projet? ...
 - Typographies (au moins 2 graisses, pour le titre et le générique) : Futura
     - Quel est le lien avec le projet? Une typographie simple et épurée pour épousé l'esthétique brutaliste architecturale 
