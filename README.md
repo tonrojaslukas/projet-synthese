@@ -22,9 +22,9 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : 
+- Une phrase (logline : un personnage, un objectif, un obstacle) : Prisonnier d'une routine étouffante, un réalisateur raté bascule dans un labyrinthe brutaliste où chaque couloir réveille ses regrets.
 - Format (long métrage, série de ... épisodes de ... minutes, capsules) : Long métrage (2h)
-- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir, mélancolique et introspectif
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir, mélancolique et introspectif.
 
 ### Les éléments importants appliqués au projet
 
