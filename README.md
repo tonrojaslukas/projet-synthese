@@ -50,8 +50,9 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+
 ![moodboard](moodboard_film.webp)
+
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Béton limina ET industriel 
     - Quel est le lien avec le projet? Cette gamme froide transmet visuellement la solitude, l'enfermement psychologique et les regrets du personnage.
 - Typographies (au moins 2 graisses, pour le titre et le générique) : Futura
