@@ -54,7 +54,7 @@ Le concept offre une immersion qui favorise à l'appréciation du film et une es
 ## 3. La direction artistique (moodboard)
 
 
-![moodboard](moodboard_film.webp)
+![moodboard-film](moodboard_film.webp)
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Béton limina ET industriel 
     - Quel est le lien avec le projet? Cette gamme froide transmet visuellement la solitude, l'enfermement psychologique et les regrets du personnage.
@@ -139,9 +139,15 @@ Insérez l'image ici
 - Image 8 : ![generique_08](TonRojas-Lukas_generique_08.jpg)
 - Image 9 : ![generique_09](TonRojas-Lukas_generique_09.jpg)
 - Image 10 :![generique_10](TonRojas-Lukas_generique_10.jpg)
-
+- Moodboard :![moodboard_generique](TonRojas-Lukas_moodboard_generique.jpg)
+  
 ## 9. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : Images généré par IA ( Gemini 4 Hydrogen)
+- « Trame narrative », par Lukas Ton Rojas
+- « Moodboard-Film  », par Lukas Ton Rojas
+- « Scénarimage entier », par Gemini 4 Hydrogen
+- « Scénarimage 1 à 3 », par Gemini 4 Hydrogen
+- « Générique 1 à 10 », par Lukas Ton Rojas
+- « Moodboard générique », par Lukas Ton Rojas
+
+- Contenu généré par IA : outil et version, requête utilisée : Images généré par IA (Gemini 4 Hydrogen)
