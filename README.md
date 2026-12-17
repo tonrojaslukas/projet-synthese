@@ -36,6 +36,9 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
     - Le déclenchement : Comme chaque matin il se rend à son travail en métro, ce matin là il s'endort et se réveille dans une station de métro bétonnée. 
     - Le revirement (plot twist) : Nous apprenons que l'univers dans lequel le protagoniste découvre est le fruit de son imagination et que le film qu'il voulait réaliser est autour de cette univers. + Finalement sort de son imagination qui est l'expérience de l'univers métro brutaliste.
     - La fin : Au final tout ce qui se passait était dans sa tête (imagination) et on dévoile le film que l'on viens de regarder est le film du protagoniste
+ 
+    - ![trame-narrative](OFF-TRACK-DRAWWIO.png)
+
 - **Le personnage principal** :
     - Description (physique et psychologique) : Un homme ayant la quarantaine, célibataire. C'est un homme artistique, réalisateur, qui a beaucoup de regret, c'est un échec.
     - Son désir (ce qu'il veut) : Il veut réaliser un film (META : le film qu'il veut réaliser est en faite le film que l'on regarde)
