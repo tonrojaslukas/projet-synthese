@@ -123,7 +123,21 @@ Insérez l'image ici
 - Ce qui le distingue de la concurrence : Le film utilise l'architecture brutaliste ppur la plupart des décors 
 - Pourquoi il pourrait attirer des contributeurs : Offre un univers visuel fort et mémorable, plot-twist subtile.
 
-## 8. Sources et crédits
+## 8. Images annexes
+
+- Générique :
+- Image 1 : ![generique_01](TonRojas-Lukas_generique_01.jpg)
+- Image 2 : ![generique_02](TonRojas-Lukas_generique_02.jpg)
+- Image 3 : ![generique_03](TonRojas-Lukas_generique_03.jpg)
+- Image 4 : ![generique_04](TonRojas-Lukas_generique_04.jpg)
+- Image 5 : ![generique_05](TonRojas-Lukas_generique_05.jpg)
+- Image 6 : ![generique_06](TonRojas-Lukas_generique_06.jpg)
+- Image 7 : ![generique_07](TonRojas-Lukas_generique_07.jpg)
+- Image 8 : ![generique_08](TonRojas-Lukas_generique_08.jpg)
+- Image 9 : ![generique_09](TonRojas-Lukas_generique_09.jpg)
+- Image 10 :![generique_10](TonRojas-Lukas_generique_10.jpg)
+
+## 9. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
