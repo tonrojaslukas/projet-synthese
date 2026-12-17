@@ -9,7 +9,7 @@ Phrase choc : En  dehors du chemin, chaques murs ont des souvenirs.
 
 ### Le public cible
 
-Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : jeune adulte et plus qui aime le cinéma et les liminal spaces.
+Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) :Les jeunes adultes cinéphiles (18 à 35 ans) et les créatifs  déjà sensibles au cinéma d'auteur atmosphérique dans la veine d'A24
 
 Ce qui est important pour ce public : D'aller voir un film avec un scénario intéressant avec des décors "liminal spaces". 
 
@@ -22,7 +22,7 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : Prisonnier d'une routine étouffante, un réalisateur raté bascule dans un labyrinthe brutaliste où chaque couloir réveille ses regrets.
+- Une phrase (logline : un personnage, un objectif, un obstacle) : Prisonnier d'une routine étouffante, un réalisateur raté bascule dans un labyrinthe brutaliste où chaque couloir réveille ses regrets. Il finira par surmonté ses regrets et réalisera son film.
 - Format (long métrage, série de ... épisodes de ... minutes, capsules) : Long métrage (2h)
 - Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ton sérieux et but d'émouvoir et divertir, mélancolique et introspectif.
 
@@ -46,7 +46,7 @@ Ce qui est important pour ce public : D'aller voir un film avec un scénario int
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Le concept offre une immersion qui favorise à l'appréciation du film et une esthétique pratiquement jamais vu au cinéma. Invite à la réflexion à cause du plot-twist qui ne sera pas donné explicitement donc potentiellement un revisonnement. Thèmes universels (doute, regret, échec) créent une forte connexion émotionnelle avec le public.
 
 ## 3. La direction artistique (moodboard)
 
@@ -105,23 +105,23 @@ Insérez l'image ici
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : film contemplatif et minimaliste peut perdre l'attention du spectateur si les plans s'étirent et que le montage est trop lent. (solution : Gardé le spectateur toujours à l'affut de ce qui passe entre le plot-twist et également avec peut-etre de la compassion envers le personnage principal)
+- Risque 2 : Risque narratif / équilibre du plot twist (solution : Doser les indices visuels pour garder le spectateur intrigué, sans jamais surligner la chute.)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+| 1 | Court-métrage seulement |
+| 2 | Long-métrage comme présenté |
+| 3 | Deuxième Opus |
+- Promotion de la campagne (1 stratégie) : apercu des décors sur Instagram Reels / TikTok (15 à 30 secondes) (pourquoi elle rejoint le public cible : Ceux qui aime les esthétiques liminales, de brutalisme et de thrillers psychologiques sont très actifs sur les réseaux sociaux)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : Off Track fusionne l'esthétique des liminal spaces et du brutalisme avec une narration méta-cinématographique sur rêve artistique.
+- Ce qui rend le projet innovant : Off Track fusionne l'esthétique des liminal spaces et de l'architcture brutaliste avec une narration méta-cinématographique sur le rêve artistique.
 - Ce qui le distingue de la concurrence : Le film utilise l'architecture brutaliste ppur la plupart des décors 
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Pourquoi il pourrait attirer des contributeurs : Offre un univers visuel fort et mémorable, plot-twist subtile.
 
 ## 8. Sources et crédits
 
