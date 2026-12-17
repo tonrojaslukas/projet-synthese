@@ -87,7 +87,7 @@ Insérez l'image ici
 - Tâche : Tournage des scènes en prise de vue réelle
 - Tâche : Enregistrement des sons
 - Tâche : Réalisations de la musique
-- Intervenants : Réalisateur, acteur principal, ingénieur du son, équipe lumière
+- Intervenants : Réalisateur, acteurs principaux, ingénieur du son, équipe lumière
 - Livrable de fin de phase : Ensemble des rushes image et son sécurisés
 
 ### Postproduction
@@ -95,7 +95,7 @@ Insérez l'image ici
 - Tâche : Montage image
 - Tâche : mixage final
 - Tâche : Création des effets visuels
-- Intervenants : Monteur, étalonneur, compositeur musical, designer sonore, artistes VFX, mixeur son
+- Intervenants : Monteur, compositeur musical, designer sonore, artistes VFX, mixeur son
 - Livrable de fin de phase : Master final du film
 
 ### Opération
